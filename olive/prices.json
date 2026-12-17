@@ -1,131 +1,195 @@
 {
- "updatedAt": "2026-12-17",
- "tinKg": 16,
- "litresPerTin": 17.5,
- "usdRates": {
-  "EUR": 0.9317,
-  "TND": 3.11,
-  "TRY": 51.28
- },
- "fxDate": "2026-12-15",
- "fxNote": "اليورو من البنك المركزي الأوروبي، والدينار والليرة سعر تقريبي",
- "countries": [
-  {
-   "id": "es",
-   "name": "إسبانيا",
-   "prevTin": null,
-   "quotes": [
-    {
-     "label": "معاصر إسبانيا",
-     "grade": "بكر ممتاز",
-     "low": 2.78,
-     "currency": "EUR",
-     "unit": "kg",
-     "date": "2026-12-14",
-     "period": "8 إلى 14 ديسمبر",
-     "source": "Poolred"
-    },
-    {
-     "label": "معاصر إسبانيا",
-     "grade": "لامبانتي",
-     "low": 2.44,
-     "currency": "EUR",
-     "unit": "kg",
-     "date": "2026-12-14",
-     "period": "8 إلى 14 ديسمبر",
-     "source": "Poolred"
-    }
-   ]
+  "updatedAt": "2026-12-17",
+  "tinKg": 16,
+  "litresPerTin": 17.5,
+  "usdRates": {
+    "EUR": 0.9317,
+    "TND": 3.11,
+    "TRY": 51.28
   },
-  {
-   "id": "it",
-   "name": "إيطاليا",
-   "prevTin": null,
-   "quotes": [
+  "fxDate": "2026-12-15",
+  "fxNote": "اليورو من البنك المركزي الأوروبي، والدينار والليرة سعر تقريبي",
+  "countries": [
     {
-     "label": "متوسط إيطاليا",
-     "grade": "بكر ممتاز",
-     "low": 4.39,
-     "currency": "EUR",
-     "unit": "kg",
-     "date": "2026-12-06",
-     "period": "30 نوفمبر إلى 6 ديسمبر",
-     "source": "ISMEA"
+      "id": "es",
+      "name": "إسبانيا",
+      "prevTin": null,
+      "quotes": [
+        {
+          "label": "معاصر إسبانيا",
+          "grade": "بكر ممتاز",
+          "low": 2.78,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-14",
+          "period": "8 إلى 14 ديسمبر",
+          "source": "Poolred"
+        },
+        {
+          "label": "معاصر إسبانيا",
+          "grade": "لامبانتي",
+          "low": 2.44,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-14",
+          "period": "8 إلى 14 ديسمبر",
+          "source": "Poolred"
+        }
+      ]
     },
     {
-     "label": "سوق باري",
-     "grade": "بكر ممتاز",
-     "low": 3.85,
-     "currency": "EUR",
-     "unit": "kg",
-     "date": "2026-11-30",
-     "source": "ISMEA"
+      "id": "it",
+      "name": "إيطاليا",
+      "prevTin": null,
+      "quotes": [
+        {
+          "label": "متوسط إيطاليا",
+          "grade": "بكر ممتاز",
+          "low": 4.39,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-06",
+          "period": "30 نوفمبر إلى 6 ديسمبر",
+          "source": "ISMEA"
+        },
+        {
+          "label": "سوق باري",
+          "grade": "بكر ممتاز",
+          "low": 3.85,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-11-30",
+          "source": "ISMEA"
+        },
+        {
+          "label": "متوسط إيطاليا",
+          "grade": "لامبانتي",
+          "low": 2.38,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-06",
+          "period": "30 نوفمبر إلى 6 ديسمبر",
+          "source": "ISMEA"
+        }
+      ]
     },
     {
-     "label": "متوسط إيطاليا",
-     "grade": "لامبانتي",
-     "low": 2.38,
-     "currency": "EUR",
-     "unit": "kg",
-     "date": "2026-12-06",
-     "period": "30 نوفمبر إلى 6 ديسمبر",
-     "source": "ISMEA"
+      "id": "tn",
+      "name": "تونس",
+      "prevTin": null,
+      "quotes": [
+        {
+          "label": "شراء المعاصر دوكمة",
+          "grade": "زيت الموسم الجديد",
+          "low": 10,
+          "high": 10.5,
+          "currency": "TND",
+          "unit": "L",
+          "date": "2026-11-30",
+          "period": "آخر نوفمبر",
+          "source": "Agritunisie"
+        },
+        {
+          "label": "بيع المعاصر",
+          "grade": "زيت الموسم الجديد",
+          "low": 12,
+          "currency": "TND",
+          "unit": "L",
+          "date": "2026-11-30",
+          "period": "آخر نوفمبر",
+          "source": "Agritunisie"
+        }
+      ]
+    },
+    {
+      "id": "tr",
+      "name": "تركيا",
+      "prevTin": null,
+      "quotes": [
+        {
+          "label": "بورصة إدرميت",
+          "grade": "سيزما (بكر ممتاز)",
+          "low": 199.39,
+          "currency": "TRY",
+          "unit": "kg",
+          "date": "2026-12-11",
+          "source": "بورصة إدرميت"
+        },
+        {
+          "label": "بورصة نازيلي",
+          "grade": "سيزما (بكر ممتاز)",
+          "low": 150,
+          "currency": "TRY",
+          "unit": "kg",
+          "date": "2026-11-27",
+          "source": "بورصة نازيلي"
+        }
+      ]
+    },
+    {
+      "id": "gr",
+      "name": "اليونان",
+      "prevTin": null,
+      "quotes": [
+        {
+          "label": "متوسط اليونان",
+          "grade": "بكر ممتاز",
+          "low": 3.25,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-06",
+          "period": "30 نوفمبر إلى 6 ديسمبر",
+          "source": "Oleista"
+        },
+        {
+          "label": "معاصر لاكونيا",
+          "grade": "بكر ممتاز",
+          "low": 2.8,
+          "high": 3.2,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-08",
+          "source": "Notospress"
+        },
+        {
+          "label": "متوسط اليونان",
+          "grade": "لامبانتي",
+          "low": 2.3,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-12-06",
+          "period": "30 نوفمبر إلى 6 ديسمبر",
+          "source": "Oleista"
+        }
+      ]
+    },
+    {
+      "id": "pt",
+      "name": "البرتغال",
+      "prevTin": null,
+      "quotes": [
+        {
+          "label": "متوسط البرتغال",
+          "grade": "بكر ممتاز",
+          "low": 3.15,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-11-30",
+          "period": "24 إلى 30 نوفمبر",
+          "source": "Oleista"
+        },
+        {
+          "label": "متوسط البرتغال",
+          "grade": "بكر",
+          "low": 2.93,
+          "currency": "EUR",
+          "unit": "kg",
+          "date": "2026-11-30",
+          "period": "24 إلى 30 نوفمبر",
+          "source": "Oleista"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "tn",
-   "name": "تونس",
-   "prevTin": null,
-   "quotes": [
-    {
-     "label": "شراء المعاصر دوكمة",
-     "grade": "زيت الموسم الجديد",
-     "low": 10,
-     "high": 10.5,
-     "currency": "TND",
-     "unit": "L",
-     "date": "2026-11-30",
-     "period": "آخر نوفمبر",
-     "source": "Agritunisie"
-    },
-    {
-     "label": "بيع المعاصر",
-     "grade": "زيت الموسم الجديد",
-     "low": 12,
-     "currency": "TND",
-     "unit": "L",
-     "date": "2026-11-30",
-     "period": "آخر نوفمبر",
-     "source": "Agritunisie"
-    }
-   ]
-  },
-  {
-   "id": "tr",
-   "name": "تركيا",
-   "prevTin": null,
-   "quotes": [
-    {
-     "label": "بورصة إدرميت",
-     "grade": "سيزما (بكر ممتاز)",
-     "low": 199.39,
-     "currency": "TRY",
-     "unit": "kg",
-     "date": "2026-12-11",
-     "source": "بورصة إدرميت"
-    },
-    {
-     "label": "بورصة نازيلي",
-     "grade": "سيزما (بكر ممتاز)",
-     "low": 150,
-     "currency": "TRY",
-     "unit": "kg",
-     "date": "2026-11-27",
-     "source": "بورصة نازيلي"
-    }
-   ]
-  }
- ],
- "fetchedAt": "2026-12-17T10:27:00Z"
+  ],
+  "fetchedAt": "2026-12-17T10:35:00Z"
 }
