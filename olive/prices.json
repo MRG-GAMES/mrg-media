@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "tinKg": 16,
   "litresPerTin": 17.5,
   "usdRates": {
-    "EUR": 0.9317,
+    "EUR": 0.9336,
     "TND": 3.11,
     "TRY": 51.28
   },
-  "fxDate": "2026-12-15",
+  "fxDate": "2026-12-17",
   "fxNote": "اليورو من البنك المركزي الأوروبي، والدينار والليرة سعر تقريبي",
   "countries": [
     {
@@ -40,16 +40,16 @@
     {
       "id": "it",
       "name": "إيطاليا",
-      "prevTin": null,
+      "prevTin": 75.39,
       "quotes": [
         {
           "label": "متوسط إيطاليا",
           "grade": "بكر ممتاز",
-          "low": 4.39,
+          "low": 4.31,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-06",
-          "period": "30 نوفمبر إلى 6 ديسمبر",
+          "date": "2026-12-13",
+          "period": "7 إلى 13 ديسمبر",
           "source": "ISMEA"
         },
         {
@@ -64,11 +64,11 @@
         {
           "label": "متوسط إيطاليا",
           "grade": "لامبانتي",
-          "low": 2.38,
+          "low": 2.31,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-06",
-          "period": "30 نوفمبر إلى 6 ديسمبر",
+          "date": "2026-12-13",
+          "period": "7 إلى 13 ديسمبر",
           "source": "ISMEA"
         }
       ]
@@ -144,12 +144,11 @@
         {
           "label": "معاصر لاكونيا",
           "grade": "بكر ممتاز",
-          "low": 2.8,
-          "high": 3.2,
+          "low": 3.25,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-08",
-          "source": "Notospress"
+          "date": "2026-12-15",
+          "source": "AgroTypos"
         },
         {
           "label": "متوسط اليونان",
@@ -191,5 +190,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-17T10:35:00Z"
+  "fetchedAt": "2026-12-18T07:58:00Z"
 }
