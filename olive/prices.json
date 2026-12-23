@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-23",
   "tinKg": 16,
   "litresPerTin": 17.5,
   "usdRates": {
@@ -13,26 +13,26 @@
     {
       "id": "es",
       "name": "إسبانيا",
-      "prevTin": null,
+      "prevTin": 47.64,
       "quotes": [
         {
           "label": "معاصر إسبانيا",
           "grade": "بكر ممتاز",
-          "low": 2.78,
+          "low": 2.627,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-14",
-          "period": "8 إلى 14 ديسمبر",
+          "date": "2026-12-18",
+          "period": "14 إلى 18 ديسمبر",
           "source": "Poolred"
         },
         {
           "label": "معاصر إسبانيا",
           "grade": "لامبانتي",
-          "low": 2.44,
+          "low": 2.163,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-14",
-          "period": "8 إلى 14 ديسمبر",
+          "date": "2026-12-18",
+          "period": "14 إلى 18 ديسمبر",
           "source": "Poolred"
         }
       ]
