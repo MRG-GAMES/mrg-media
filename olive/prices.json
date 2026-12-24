@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "tinKg": 16,
   "litresPerTin": 17.5,
   "usdRates": {
@@ -13,26 +13,26 @@
     {
       "id": "es",
       "name": "إسبانيا",
-      "prevTin": 47.64,
+      "prevTin": 45.02,
       "quotes": [
         {
           "label": "معاصر إسبانيا",
           "grade": "بكر ممتاز",
-          "low": 2.627,
+          "low": 2.588,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-18",
-          "period": "14 إلى 18 ديسمبر",
+          "date": "2026-12-21",
+          "period": "15 إلى 21 ديسمبر",
           "source": "Poolred"
         },
         {
           "label": "معاصر إسبانيا",
           "grade": "لامبانتي",
-          "low": 2.163,
+          "low": 2.108,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-18",
-          "period": "14 إلى 18 ديسمبر",
+          "date": "2026-12-21",
+          "period": "15 إلى 21 ديسمبر",
           "source": "Poolred"
         }
       ]
@@ -40,35 +40,35 @@
     {
       "id": "it",
       "name": "إيطاليا",
-      "prevTin": 75.39,
+      "prevTin": 73.86,
       "quotes": [
         {
           "label": "متوسط إيطاليا",
           "grade": "بكر ممتاز",
-          "low": 4.31,
+          "low": 3.98,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-13",
-          "period": "7 إلى 13 ديسمبر",
+          "date": "2026-12-20",
+          "period": "14 إلى 20 ديسمبر",
           "source": "ISMEA"
         },
         {
           "label": "سوق باري",
           "grade": "بكر ممتاز",
-          "low": 3.85,
+          "low": 3.45,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-11-30",
+          "date": "2026-12-14",
           "source": "ISMEA"
         },
         {
           "label": "متوسط إيطاليا",
           "grade": "لامبانتي",
-          "low": 2.31,
+          "low": 2.24,
           "currency": "EUR",
           "unit": "kg",
-          "date": "2026-12-13",
-          "period": "7 إلى 13 ديسمبر",
+          "date": "2026-12-20",
+          "period": "14 إلى 20 ديسمبر",
           "source": "ISMEA"
         }
       ]
@@ -190,5 +190,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-23T08:10:00Z"
+  "fetchedAt": "2026-12-24T07:55:00Z"
 }
